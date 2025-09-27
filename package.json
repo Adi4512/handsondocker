@@ -1,0 +1,14 @@
+{
+  "name": "handsondocker",
+  "version": "1.0.0",
+  "description": "docker handson",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "adi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
